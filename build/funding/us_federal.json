@@ -5,14 +5,6 @@
  "funder_org": null,
  "grants": [
   {
-   "amount": 999996,
-   "id": "ASST_NON_HDTRA12610002_097",
-   "purchase": false,
-   "recipient": "Battelle",
-   "title": "The proposal leverages a novel polymeric/protein nanoparticles (pnp) platform that will be used to deliver an episomal dna, which consists of an episomal construct with a tetracycline inducer-promoter (tre). synthesis of pnps that target th (Defense Threat Reduction Agency, grant)",
-   "year": 2026
-  },
-  {
    "amount": 2556520,
    "id": "CONT_AWD_70RSAT26FR0000002_7001_HSHQDC15C00064_7001",
    "purchase": false,
@@ -77,7 +69,7 @@
    "year": 2025
   },
   {
-   "amount": 796975,
+   "amount": 1083190,
    "id": "CONT_AWD_70RSAT25FR0000014_7001_HSHQDC15C00064_7001",
    "purchase": false,
    "recipient": "Battelle",
@@ -485,7 +477,7 @@
    "year": 2021
   },
   {
-   "amount": 262367,
+   "amount": 221584,
    "id": "CONT_AWD_70RSAT21FR0000010_7001_HSHQDC15C00064_7001",
    "purchase": false,
    "recipient": "Battelle",
@@ -709,7 +701,7 @@
    "year": 2020
   },
   {
-   "amount": 932284,
+   "amount": 869325,
    "id": "CONT_AWD_70RSAT20FR0000120_7001_HSHQDC15C00064_7001",
    "purchase": false,
    "recipient": "Battelle",
@@ -725,7 +717,7 @@
    "year": 2020
   },
   {
-   "amount": 695029,
+   "amount": 648337,
    "id": "CONT_AWD_70RSAT20FR0000168_7001_HSHQDC15C00064_7001",
    "purchase": false,
    "recipient": "Battelle",
